@@ -1,0 +1,22 @@
+{
+  "name": "@quiz/client-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@quiz/domain": "workspace:*",
+    "effect": "^4.0.5"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tanstack/react-query": "^5.104.5",
+    "typescript": "^5.9.3"
+  }
+}

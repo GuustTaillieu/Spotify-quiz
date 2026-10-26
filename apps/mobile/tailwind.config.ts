@@ -1,0 +1,18 @@
+import type { Config } from "tailwindcss"
+
+export default {
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {
+      colors: {
+        spotify: "#1db954",
+        "neon-cyan": "#00f0ff",
+        "neon-pink": "#ff007f",
+        "bg-dark": "#09090b",
+        "card-dark": "#18181b",
+      },
+    },
+  },
+  plugins: [],
+} satisfies Config
